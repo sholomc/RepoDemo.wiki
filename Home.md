@@ -2,7 +2,7 @@ Welcome to the RepoDemo wiki!  You will find guides to specialized views within 
 
 * [Acquirers] (https://github.com/sholomc/RepoDemo/tree/Acquistion)
 * [Integrators](https://github.com/sholomc/RepoDemo/tree/Integrator)
-* [Modelers] (https://github.com/sholomc/SCSDemo/tree/modeling)
+* [Modelers] (https://github.com/sholomc/RepoDemo/tree/Modeler)
 * Testers and Verifiers
 
 
