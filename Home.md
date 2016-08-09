@@ -6,5 +6,3 @@ Welcome to the RepoDemo wiki!  You will find guides to specialized views within 
 * Testers and Verifiers
 
 
-
-https://github.com/sholomc/RepoDemo/tree/Acquistion
